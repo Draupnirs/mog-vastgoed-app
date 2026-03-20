@@ -2,7 +2,7 @@
 // MOG Vastgoed — Main App Controller
 // ============================================================
 
-// State (NO localStorage)
+// State — stored in JS variables only
 let isLoggedIn = false;
 let currentView = 'map';
 let appInitialized = false;
